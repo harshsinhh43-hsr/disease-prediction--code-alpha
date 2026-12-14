@@ -164,3 +164,4 @@ Access the application at `http://localhost:8000`.
 
 ## ⚠️ Clinical Disclaimer
 This application is designed solely for educational, academic, and clinical decision-support research. It is **not** a certified medical diagnostic device and must not replace professional clinical diagnosis, clinical consultation, or laboratory testing by a qualified healthcare provider.
+# disease-prediction--code-alpha
